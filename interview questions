@@ -1,0 +1,7 @@
+CAN WE CREATE MULTIPLE MAIN METHODS IN A SINGLE CLASS??
+
+yES, it is possible, but the main method which is containing string[] args is considered as main method.
+
+2) Can we implement a programm without creating a class??
+
+yes it is possible in the current updation of java version
